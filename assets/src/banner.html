@@ -1,0 +1,130 @@
+<!doctype html>
+<!-- Source for assets/banner.png. Render at 1280x420, device scale factor 2 (TypeSafe / Jev Cookbook theme). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jev Contact Tournament banner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=VT323&display=block" rel="stylesheet">
+<style>
+  :root { --pink: #f386a1; --ink: #1e1e1e; --paper: #fefefe; --panel: #dedede; --magenta: #e551ba; --scanpink: #df1e7a; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 420px; overflow: hidden; background: var(--pink); }
+  body { position: relative; font-family: "VT323", "DejaVu Sans Mono", monospace; color: var(--ink); }
+
+  .frame { position: absolute; inset: 28px 32px; border: 1px solid var(--ink); overflow: hidden; }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(var(--ink) 0.7px, transparent 1px); background-size: 6px 6px; opacity: .42; }
+  .blob { position: absolute; border-radius: 50%; background-image: radial-gradient(var(--ink) 1.25px, transparent 1.5px); background-size: 4px 4px;
+          -webkit-mask-image: radial-gradient(circle, #000 0%, #000 22%, rgba(0,0,0,.55) 45%, transparent 68%);
+          mask-image: radial-gradient(circle, #000 0%, #000 22%, rgba(0,0,0,.55) 45%, transparent 68%); }
+  .tag { position: absolute; left: 0; top: 0; background: var(--ink); color: var(--pink); font-size: 20px; line-height: 22px; padding: 0 9px; letter-spacing: .6px; }
+
+  .mark { position: absolute; width: 9px; height: 9px; border: 0 solid var(--ink); }
+  .mark.tl { left: 12px; top: 10px; border-left-width: 1px; border-top-width: 1px; }
+  .mark.tr { right: 12px; top: 10px; border-right-width: 1px; border-top-width: 1px; }
+  .mark.bl { left: 12px; bottom: 10px; border-left-width: 1px; border-bottom-width: 1px; }
+  .mark.br { right: 12px; bottom: 10px; border-right-width: 1px; border-bottom-width: 1px; }
+
+  h1 { position: absolute; left: 74px; top: 80px; font-family: "Inter", "DejaVu Sans", Arial, sans-serif; font-weight: 700; font-size: 60px; line-height: 1; letter-spacing: -2.6px; color: var(--ink); }
+  .sub { position: absolute; left: 78px; top: 162px; font-size: 27px; line-height: 30px; }
+  .sub span { background: var(--ink); color: var(--paper); padding: 1px 10px; }
+  .chips { position: absolute; left: 78px; top: 208px; display: flex; gap: 7px; font-size: 21px; line-height: 24px; }
+  .chips b { font-weight: 400; background: var(--panel); padding: 1px 8px; border: 1px solid var(--ink); }
+
+  .win { position: absolute; background: var(--panel); border: 1px solid var(--ink); box-shadow: inset 0 0 0 2px var(--paper), 3px 3px 0 rgba(30,30,30,.92); }
+  .bar { background: var(--ink); color: var(--paper); font-size: 18px; line-height: 21px; padding: 0 7px; display: flex; justify-content: space-between; }
+  .body { padding: 8px 10px 9px; font-size: 20px; line-height: 22px; }
+  .big { display: inline-block; background: var(--ink); color: var(--paper); font-size: 32px; line-height: 30px; padding: 1px 6px; margin-bottom: 4px; }
+  .row { display: flex; align-items: center; gap: 8px; }
+  .row i { font-style: normal; margin-left: auto; }
+  .row.hot { background: var(--ink); color: var(--paper); margin: 0 -4px; padding: 0 4px; }
+  .row.hot i { color: var(--pink); }
+
+  .grid { display: grid; grid-template-columns: repeat(10, 14px); grid-template-rows: repeat(8, 11px); gap: 2px; margin-top: 6px; }
+  .cell { background: #141418; border: 1px solid #3c3c44; }
+  .cell.warm { background: var(--pink); border-color: var(--ink); }
+  .cell.peak { background: var(--magenta); border-color: var(--paper); }
+
+  .meter { height: 14px; border: 1px solid var(--ink); background: var(--paper); margin-top: 5px; position: relative; }
+  .meter u { position: absolute; left: 0; top: 0; bottom: 0; background: var(--magenta); }
+
+  .scene { position: relative; width: 96px; height: 86px; flex-shrink: 0; border: 1px solid var(--ink); background: #000000; display: flex; align-items: center; justify-content: center; }
+  .bbox { position: absolute; left: 20px; top: 10px; width: 56px; height: 66px; border: 3px solid var(--magenta); }
+</style>
+</head>
+<body>
+  <div class="mark tl"></div><div class="mark tr"></div><div class="mark bl"></div><div class="mark br"></div>
+
+  <div class="frame">
+    <div class="dots"></div>
+    <div class="blob" style="width:520px;height:520px;left:-170px;top:190px;"></div>
+    <div class="blob" style="width:560px;height:560px;right:-150px;top:-40px;"></div>
+    <div class="blob" style="width:300px;height:300px;left:470px;top:-190px;opacity:.8;"></div>
+    <div class="tag">JEV.CONTACT-TOURNAMENT</div>
+  </div>
+
+  <h1>Jev Contact Tournament</h1>
+  <div class="sub"><span>1,464 icons · 1 hidden TypeSafe AI logo · 21 calls</span></div>
+  <div class="chips"><b>+choice 81-way</b><b>+noul</b><b>+score</b><b>+box</b><b>+python in control</b></div>
+
+  <!-- Live telemetry summary window -->
+  <div class="win" style="left:78px;top:256px;width:392px;">
+    <div class="bar"><span>jev-1.14.0 · 1671x941 live scan</span><span>_ x</span></div>
+    <div class="body" style="padding:6px 10px;">
+      <div class="row hot"><span>LOCK #990 @ (1176,599)</span><i>IoU 1.00</i></div>
+      <div class="row"><span>Finals margin 0.69 vs 0.01</span><i>69x</i></div>
+      <div class="row"><span>21 calls · 4.99s live</span><i>$0.0038</i></div>
+    </div>
+  </div>
+
+  <!-- TARGET LOCK window -->
+  <div class="win" style="left:492px;top:256px;width:306px;">
+    <div class="bar"><span>TARGET LOCK</span><span>_ x</span></div>
+    <div class="body" style="display:flex;gap:12px;align-items:center;padding:6px 10px;">
+      <div>
+        <span class="big">22x30</span>
+        <div>0.04% of frame</div>
+        <div>1-in-1,464 hit</div>
+      </div>
+      <div class="scene">
+        <svg width="34" height="50" viewBox="0 0 99 144" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M76.4576 17.5651V42.3984L98.8152 56.9225L98.8213 111.911L49.4046 144L22.3637 126.441V100.92L0 86.3963V32.0953L2.12872 30.7086L49.4106 0L76.4576 17.5651ZM35.6044 123.899L49.3985 132.858L85.5624 109.362L71.7744 100.41L35.6044 123.899ZM54.0756 61.9949V86.4024L31.7058 100.927V115.292L67.1155 92.296V53.5286L54.0756 61.9949ZM76.4576 92.3082L89.4732 100.762V61.9888L76.4576 53.5347V92.3082ZM13.2467 83.8601L27.0347 92.8191L40.8289 83.8601L27.0408 74.9072L13.2467 83.8601ZM9.34204 37.1617V75.26L22.3637 66.7998V42.3923L44.7396 27.8561V14.1652L9.34204 37.1617ZM31.7058 66.7937L44.7335 75.2539V61.9888L31.7058 53.5286V66.7937ZM35.6044 44.9225L49.4106 53.8875L63.2048 44.9285L49.4046 35.9635L35.6044 44.9225ZM54.0817 27.8561L67.1155 36.3223V22.6376L54.0817 14.1652V27.8561Z" fill="#DF1E7A"/>
+        </svg>
+        <div class="bbox"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHEET 13 81-WAY CHOICE window -->
+  <div class="win" style="left:878px;top:46px;width:214px;">
+    <div class="bar"><span>SHEET 13 · 81-WAY</span><span>_ x</span></div>
+    <div class="body">
+      <div class="row"><span class="big" style="margin-bottom:0;font-size:26px;">A1..H10</span><i>D1 HIT</i></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+
+  <!-- FORENSIC GATE window -->
+  <div class="win" style="left:970px;top:248px;width:244px;">
+    <div class="bar"><span>FORENSIC GATE</span><span>_ x</span></div>
+    <div class="body">
+      <span class="big">CERTIFIED</span>
+      <div class="row"><span>Noul 0.67</span><i>Score 2.69/3</i></div>
+      <div class="meter"><u style="width:100%;"></u></div>
+    </div>
+  </div>
+
+  <script>
+    const grid = document.getElementById('grid');
+    for (let r = 0; r < 8; r++) {
+      for (let c = 0; c < 10; c++) {
+        const d = document.createElement('div');
+        d.className = 'cell';
+        if (r === 3 && c === 0) d.className += ' peak'; // D1 = exact hit!
+        else if ((r === 0 && c === 3) || (r === 5 && c === 7)) d.className += ' warm';
+        grid.appendChild(d);
+      }
+    }
+  </script>
+</body>
+</html>

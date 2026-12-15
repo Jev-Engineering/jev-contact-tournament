@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jev-contact-tournament"
+version = "0.1.0"
+description = "Exhaustive 1-in-1,464 needle-in-a-haystack visual search using TypeSafe Jev 1.14.0 Contact-Sheet Set-of-Mark Choice Tournaments."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=1.26",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.4",
+    "typesafe-sdk>=0.7.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipykernel>=6.29",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+    "pytest>=8.3",
+    "ruff>=0.7",
+]
+
+[project.scripts]
+jev-contact-tournament = "jev_contact_tournament.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jev_contact_tournament"]
+
+[tool.ruff]
+line-length = 105
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
