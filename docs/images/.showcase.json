@@ -1,0 +1,164 @@
+{
+ "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+ "evidence": {
+  "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+  "inputs": {
+   "description": "Search dense icon contact sheets with a Jev Set-of-Mark Choice tournament for target detection.",
+   "icon_sha256": "4ccd9ab2359c94b926493086f9c9e14b9bd84a2800237846b5660117c4196d3f",
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "override_sha256": "58a9509cba440487ec1e6f44446d0f43338663e778e4f451dc1daa8e7c0c4500",
+   "owner": "Jev-Engineering",
+   "repo": "jev-contact-tournament",
+   "topics": [
+    "cli",
+    "computer-vision",
+    "jev",
+    "jupyter-notebook",
+    "python",
+    "typed-decisions",
+    "typesafe-ai"
+   ],
+   "type": "cli",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "0b0b9dfa3ff6dc62286ef17bf6874085ad60a000326435436d31d47cda8baf90"
+   },
+   "assets/benchmark_comparison.png": {
+    "sha256": "4d74d427ae8c82dc6426e28f3a430eb0d27eff809b1a8f1824271740ad45c091"
+   },
+   "assets/target_lock_overlay.png": {
+    "sha256": "6d47c06ad0e281b5ba6c2c7eb2c3015c7fa560f0f8f788d3ff168aa83b5bc3df"
+   },
+   "docs/images/banner.png": {
+    "sha256": "ce321ed78d67305570804982cfe5327be9d86fc092133d7a899b3bb5b3fc0d0d"
+   },
+   "docs/images/card.svg": {
+    "sha256": "08ad511054da7a8a0ec5ce779127b201341ae697d52b76de3b83cbaa6bd06766"
+   },
+   "media/jev_contact_tournament_demo.webp": {
+    "sha256": "0e6d605f871f7c99bab49bb210deb4f8ec112e58fd2c3a9ea9fdc95b08ed73d4"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "bfe423c92aa6015897db5194f7f86bc468e0c2c56d1c19f411611ae32f6f8d3b",
+ "inputs": {
+  "description": "Search dense icon contact sheets with a Jev Set-of-Mark Choice tournament for target detection.",
+  "icon_sha256": "4ccd9ab2359c94b926493086f9c9e14b9bd84a2800237846b5660117c4196d3f",
+  "language": "Jupyter Notebook",
+  "license": "MIT",
+  "override_sha256": "58a9509cba440487ec1e6f44446d0f43338663e778e4f451dc1daa8e7c0c4500",
+  "owner": "Jev-Engineering",
+  "repo": "jev-contact-tournament",
+  "topics": [
+   "cli",
+   "computer-vision",
+   "jev",
+   "jupyter-notebook",
+   "python",
+   "typed-decisions",
+   "typesafe-ai"
+  ],
+  "type": "cli",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 109583,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.5,
+      64.1,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Jev"
+    },
+    {
+     "box": [
+      596.1,
+      241.5,
+      141.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "manifest",
+     "text": "Python 3.11+"
+    },
+    {
+     "box": [
+      749.2,
+      241.5,
+      91.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "readme",
+     "text": "Offline"
+    },
+    {
+     "box": [
+      852.7,
+      241.5,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "bfe423c92aa6015897db5194f7f86bc468e0c2c56d1c19f411611ae32f6f8d3b",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1497317429,
+   "scale": 2,
+   "sha256": "ce321ed78d67305570804982cfe5327be9d86fc092133d7a899b3bb5b3fc0d0d"
+  },
+  "card.svg": {
+   "bytes": 20016,
+   "fingerprint": "bfe423c92aa6015897db5194f7f86bc468e0c2c56d1c19f411611ae32f6f8d3b",
+   "repository_id": 1497317429,
+   "sha256": "08ad511054da7a8a0ec5ce779127b201341ae697d52b76de3b83cbaa6bd06766"
+  }
+ },
+ "provenance": {
+  "fingerprint": "bfe423c92aa6015897db5194f7f86bc468e0c2c56d1c19f411611ae32f6f8d3b",
+  "first_run_at": "2026-12-15T11:09:35Z",
+  "last_changed_at": "2026-12-15T11:09:35Z",
+  "last_run_at": "2026-12-15T11:09:35Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/benchmark_comparison.png",
+   "assets/target_lock_overlay.png",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "media/jev_contact_tournament_demo.webp"
+  ],
+  "target": {
+   "id": "Jev-Engineering/jev-contact-tournament",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
