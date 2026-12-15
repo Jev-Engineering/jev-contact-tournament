@@ -11,11 +11,11 @@
 ## Live Demo
 
 <p align="center">
-  <a href="https://x.com/bebuu_ai/status/2132377554426138797" title="Watch the full 1080p demo with sound on X">
+  <a href="https://x.com/CompleteTechLLC/status/2132713865616273635" title="Watch the full 1080p demo with sound on X">
     <img src="media/jev_contact_tournament_demo.webp" alt="Jev Contact Tournament live 1,464-icon scan demo — click to watch with sound on X" width="100%" />
   </a>
   <br />
-  <a href="https://x.com/bebuu_ai/status/2132377554426138797"><strong>▶ Watch full 1080p demo with sound on X</strong></a>
+  <a href="https://x.com/CompleteTechLLC/status/2132713865616273635"><strong>▶ Watch full 1080p demo with sound on X</strong></a>
   &nbsp;·&nbsp;
   <a href="media/jev_contact_tournament_x.mp4">Download 1080p Master MP4</a>
 </p>
