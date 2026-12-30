@@ -2,3 +2,6 @@ for: Jev-Engineering/jev-contact-tournament
 chips:
   key:
   - Jev
+  attrs:
+  - Python 3.11+
+  - Offline replay

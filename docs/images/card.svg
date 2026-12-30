@@ -70,9 +70,9 @@
 <path id="c64" d="m19-74v74h-11v-74z"/>
 <path id="c65" d="m6-70q0-3 2-5 2-2 5-2 3 0 5 2 2 2 2 5 0 3-2 6 -2 2-5 2 -3 0-5-2 -2-3-2-6zm13 15v55h-11v-55z"/>
 <path id="c66" d="m58-23h-42q0 6 4 10 5 4 11 4 9 0 13-7h12q-2 7-8 12 -7 5-17 5 -8 0-14-4 -6-3-10-10 -3-6-3-15 0-8 3-14 4-7 10-10 6-4 14-4 8 0 14 3 6 4 10 10 3 6 3 14 0 3 0 6zm-12-9q0-7-4-11 -5-3-11-3 -6 0-10 3 -5 4-5 11z"/>
-<path id="c67" d="m81-70v70h-12v-48l-21 48h-8l-21-48v48h-11v-70h12l24 55 24-55z"/>
-<path id="c68" d="m19-70v70h-11v-70z"/>
-<path id="c69" d="m52-70v10h-18v60h-12v-60h-18v-10z"/>
+<path id="c67" d="m35-56v12h-3q-6 0-10 3 -3 4-3 12v29h-11v-55h11v8q2-4 7-7 4-2 9-2z"/>
+<path id="c68" d="m38-56q7 0 13 4 6 3 10 10 3 6 3 14 0 8-3 15 -4 7-10 10 -6 4-13 4 -6 0-11-3 -5-2-8-6v34h-11v-81h11v8q3-4 8-6 5-3 11-3zm-2 10q-5 0-8 2 -4 2-7 6 -2 5-2 10 0 6 2 10 3 5 7 7 3 2 8 2 4 0 8-2 4-3 6-7 2-4 2-10 0-6-2-10 -2-4-6-6 -4-2-8-2z"/>
+<path id="c69" d="m30-56q6 0 11 2 5 3 8 7v-8h11v55h-11v-8q-3 4-8 6 -5 3-11 3 -8 0-14-4 -5-3-9-10 -3-7-3-15 0-8 3-14 4-7 10-10 5-4 13-4zm2 10q-4 0-8 2 -4 2-6 6 -3 4-3 10 0 6 3 10 2 4 6 7 4 2 8 2 4 0 8-2 4-2 6-7 3-4 3-10 0-5-3-10 -2-4-6-6 -4-2-8-2z"/>
 </defs>
 <g clip-path="url(#cp1)"><rect x="0" y="0" width="400" height="160" fill="#161616"/><rect x="0" y="0" width="400" height="160" fill="url(#hp2)"/><rect x="0" y="156" width="400" height="4" fill="url(#lg3)"/></g>
 <rect x="0.5" y="0.5" width="399" height="159" rx="11.5" fill="none" stroke="#F386A1" stroke-width="1" stroke-opacity="0.48"/>
@@ -85,10 +85,8 @@
 <g fill="#161616" transform="translate(129 137.7) scale(0.105)"><use href="#c1" x="0"/><use href="#c2" x="57"/><use href="#c3" x="118.7"/></g>
 <rect x="162.8" y="124" width="80.9" height="20" rx="10" fill="#DEDEDE"/>
 <g fill="#161616" transform="translate(171.8 137.7) scale(0.105)"><use href="#c52" x="0"/><use href="#c53" x="59.5"/><use href="#c54" x="117.7"/><use href="#c55" x="154.9"/><use href="#c56" x="219.8"/><use href="#c57" x="283.6"/><use href="#c58" x="374.5"/><use href="#c59" x="433.9"/><use href="#c60" x="458"/><use href="#c60" x="493"/><use href="#c61" x="528"/></g>
-<rect x="249.7" y="124" width="52" height="20" rx="10" fill="#DEDEDE"/>
-<g fill="#161616" transform="translate(258.7 137.7) scale(0.105)"><use href="#c62" x="0"/><use href="#c63" x="78.4"/><use href="#c63" x="111.6"/><use href="#c64" x="144.8"/><use href="#c65" x="171.2"/><use href="#c57" x="197.6"/><use href="#c66" x="262.5"/></g>
-<rect x="307.7" y="124" width="36" height="20" rx="10" fill="#DEDEDE"/>
-<g fill="#161616" transform="translate(316.7 137.7) scale(0.105)"><use href="#c67" x="0"/><use href="#c68" x="88.2"/><use href="#c69" x="114.6"/></g>
+<rect x="249.7" y="124" width="88.4" height="20" rx="10" fill="#DEDEDE"/>
+<g fill="#161616" transform="translate(258.7 137.7) scale(0.105)"><use href="#c62" x="0"/><use href="#c63" x="78.4"/><use href="#c63" x="111.6"/><use href="#c64" x="144.8"/><use href="#c65" x="171.2"/><use href="#c57" x="197.6"/><use href="#c66" x="262.5"/><use href="#c67" x="350.2"/><use href="#c66" x="388.6"/><use href="#c68" x="450.3"/><use href="#c64" x="518.1"/><use href="#c69" x="544.5"/><use href="#c53" x="612.3"/></g>
 <path d="M60.0 110V127.0L67.0 134.0H111" fill="none" stroke="#F386A1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="114" cy="134" r="3" fill="#1E1E1E" stroke="#F386A1" stroke-width="1.5"/>
 <circle cx="60" cy="110" r="2.5" fill="#F386A1"/>

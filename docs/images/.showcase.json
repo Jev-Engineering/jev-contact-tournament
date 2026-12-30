@@ -1,5 +1,5 @@
 {
- "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
  "evidence": {
   "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
   "inputs": {
@@ -47,13 +47,13 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "bfe423c92aa6015897db5194f7f86bc468e0c2c56d1c19f411611ae32f6f8d3b",
+ "fingerprint": "28bebac2bacacd846deda26865418af7b3f8ea67ee34966e79fa699d18da6af8",
  "inputs": {
   "description": "Search dense icon contact sheets with a Jev Set-of-Mark Choice tournament for target detection.",
   "icon_sha256": "4ccd9ab2359c94b926493086f9c9e14b9bd84a2800237846b5660117c4196d3f",
   "language": "Jupyter Notebook",
   "license": "MIT",
-  "override_sha256": "58a9509cba440487ec1e6f44446d0f43338663e778e4f451dc1daa8e7c0c4500",
+  "override_sha256": "2cc6fe3663b0d5d9af8e0e31980916f1a8bf26abb37ba9d57fdd00ce92998dbe",
   "owner": "Jev-Engineering",
   "repo": "jev-contact-tournament",
   "topics": [
@@ -70,7 +70,7 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 109583,
+   "bytes": 109221,
    "chips": [
     {
      "box": [
@@ -91,33 +91,22 @@
       38
      ],
      "kind": "attr",
-     "source": "manifest",
+     "source": "override",
      "text": "Python 3.11+"
     },
     {
      "box": [
       749.2,
       241.5,
-      91.6,
+      154.5,
       38
      ],
      "kind": "attr",
-     "source": "readme",
-     "text": "Offline"
-    },
-    {
-     "box": [
-      852.7,
-      241.5,
-      63.6,
-      38
-     ],
-     "kind": "attr",
-     "source": "license",
-     "text": "MIT"
+     "source": "override",
+     "text": "Offline replay"
     }
    ],
-   "fingerprint": "bfe423c92aa6015897db5194f7f86bc468e0c2c56d1c19f411611ae32f6f8d3b",
+   "fingerprint": "28bebac2bacacd846deda26865418af7b3f8ea67ee34966e79fa699d18da6af8",
    "icon_source": "repo",
    "px": [
     2560,
@@ -125,13 +114,13 @@
    ],
    "repository_id": 1497317429,
    "scale": 2,
-   "sha256": "ce321ed78d67305570804982cfe5327be9d86fc092133d7a899b3bb5b3fc0d0d"
+   "sha256": "4ed6480152573fc9b56ed8c764839cb44e846291824ecbbcd3f2e55fc2802c10"
   },
   "card.svg": {
-   "bytes": 20016,
-   "fingerprint": "bfe423c92aa6015897db5194f7f86bc468e0c2c56d1c19f411611ae32f6f8d3b",
+   "bytes": 20374,
+   "fingerprint": "28bebac2bacacd846deda26865418af7b3f8ea67ee34966e79fa699d18da6af8",
    "repository_id": 1497317429,
-   "sha256": "08ad511054da7a8a0ec5ce779127b201341ae697d52b76de3b83cbaa6bd06766"
+   "sha256": "4b67629a367bb732d46544127e8396b3d422bb8631e3cd96728b68a1d4387a04"
   }
  },
  "provenance": {
